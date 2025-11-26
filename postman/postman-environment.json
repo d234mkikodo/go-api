@@ -1,0 +1,22 @@
+{
+	"id": "1a44b428-f57a-4030-9680-9c1eec1d419d",
+	"name": "DEV",
+	"values": [
+		{
+			"key": "base_url",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "auth_token",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"color": null,
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2025-11-26T12:29:33.549Z",
+	"_postman_exported_using": "Postman/11.73.3"
+}
